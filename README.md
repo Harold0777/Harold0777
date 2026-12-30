@@ -1,7 +1,7 @@
 <h1 align="center">Haroldo Diógenes</h1>
 
 <p align="center">
-  Software Engineering student at IFCE · 2nd semester · Ceará, Brazil
+  Software Engineering student at IFCE · 3nd semester · Ceará, Brazil
 </p>
 
 <p align="center">
